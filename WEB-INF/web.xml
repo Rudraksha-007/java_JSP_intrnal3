@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+<filter>
+    <filter-name>P41Filter</filter-name>
+    <filter-class>P41Filter</filter-class>
+</filter>
+<filter-mapping>
+    <filter-name>P41Filter</filter-name>
+    <url-pattern>/P41</url-pattern>
+</filter-mapping>
+
+<filter>
+    <filter-name>P42Filter</filter-name>
+    <filter-class>P42Filter</filter-class>
+</filter>
+<filter-mapping>
+    <filter-name>P42Filter</filter-name>
+    <url-pattern>/P42</url-pattern>
+</filter-mapping>
+
+<filter>
+    <filter-name>P43Filter</filter-name>
+    <filter-class>P43Filter</filter-class>
+</filter>
+<filter-mapping>
+    <filter-name>P43Filter</filter-name>
+    <url-pattern>/P43</url-pattern>
+</filter-mapping>
+
+<listener>
+    <listener-class>P44Listener</listener-class>
+</listener>
+
+<listener>
+    <listener-class>P45Listener</listener-class>
+</listener>
+    <servlet>
+        <servlet-name>P1</servlet-name>
+        <servlet-class>P1</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P1</servlet-name>
+        <url-pattern>/P1</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P2</servlet-name>
+        <servlet-class>P2</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P2</servlet-name>
+        <url-pattern>/P2</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P3</servlet-name>
+        <servlet-class>P3</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P3</servlet-name>
+        <url-pattern>/P3</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P4</servlet-name>
+        <servlet-class>P4</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P4</servlet-name>
+        <url-pattern>/P4</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P5</servlet-name>
+        <servlet-class>P5</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P5</servlet-name>
+        <url-pattern>/P5</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P6</servlet-name>
+        <servlet-class>P6</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P6</servlet-name>
+        <url-pattern>/P6</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P7</servlet-name>
+        <servlet-class>P7</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P7</servlet-name>
+        <url-pattern>/P7</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P8</servlet-name>
+        <servlet-class>P8</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P8</servlet-name>
+        <url-pattern>/P8</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P9</servlet-name>
+        <servlet-class>P9</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P9</servlet-name>
+        <url-pattern>/P9</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P10</servlet-name>
+        <servlet-class>P10</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P10</servlet-name>
+        <url-pattern>/P10</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P11</servlet-name>
+        <servlet-class>P11</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P11</servlet-name>
+        <url-pattern>/P11</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P12</servlet-name>
+        <servlet-class>P12</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P12</servlet-name>
+        <url-pattern>/P12</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P13</servlet-name>
+        <servlet-class>P13</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P13</servlet-name>
+        <url-pattern>/P13</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P14</servlet-name>
+        <servlet-class>P14</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P14</servlet-name>
+        <url-pattern>/P14</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P15</servlet-name>
+        <servlet-class>P15</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P15</servlet-name>
+        <url-pattern>/P15</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P16</servlet-name>
+        <servlet-class>P16</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P16</servlet-name>
+        <url-pattern>/P16</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P17</servlet-name>
+        <servlet-class>P17</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P17</servlet-name>
+        <url-pattern>/P17</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P18</servlet-name>
+        <servlet-class>P18</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P18</servlet-name>
+        <url-pattern>/P18</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P19</servlet-name>
+        <servlet-class>P19</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P19</servlet-name>
+        <url-pattern>/P19</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P20</servlet-name>
+        <servlet-class>P20</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P20</servlet-name>
+        <url-pattern>/P20</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P21</servlet-name>
+        <servlet-class>P21</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P21</servlet-name>
+        <url-pattern>/P21</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P22</servlet-name>
+        <servlet-class>P22</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P22</servlet-name>
+        <url-pattern>/P22</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P23</servlet-name>
+        <servlet-class>P23</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P23</servlet-name>
+        <url-pattern>/P23</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P24</servlet-name>
+        <servlet-class>P24</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P24</servlet-name>
+        <url-pattern>/P24</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P25</servlet-name>
+        <servlet-class>P25</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P25</servlet-name>
+        <url-pattern>/P25</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P26</servlet-name>
+        <servlet-class>P26</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P26</servlet-name>
+        <url-pattern>/P26</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P27</servlet-name>
+        <servlet-class>P27</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P27</servlet-name>
+        <url-pattern>/P27</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P28</servlet-name>
+        <servlet-class>P28</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P28</servlet-name>
+        <url-pattern>/P28</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P29</servlet-name>
+        <servlet-class>P29</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P29</servlet-name>
+        <url-pattern>/P29</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P30</servlet-name>
+        <servlet-class>P30</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P30</servlet-name>
+        <url-pattern>/P30</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P31</servlet-name>
+        <servlet-class>P31</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P31</servlet-name>
+        <url-pattern>/P31</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P32</servlet-name>
+        <servlet-class>P32</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P32</servlet-name>
+        <url-pattern>/P32</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P33</servlet-name>
+        <servlet-class>P33</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P33</servlet-name>
+        <url-pattern>/P33</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P34</servlet-name>
+        <servlet-class>P34</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P34</servlet-name>
+        <url-pattern>/P34</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P35</servlet-name>
+        <servlet-class>P35</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P35</servlet-name>
+        <url-pattern>/P35</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P36</servlet-name>
+        <servlet-class>P36</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P36</servlet-name>
+        <url-pattern>/P36</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P37</servlet-name>
+        <servlet-class>P37</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P37</servlet-name>
+        <url-pattern>/P37</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P38</servlet-name>
+        <servlet-class>P38</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P38</servlet-name>
+        <url-pattern>/P38</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P39</servlet-name>
+        <servlet-class>P39</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P39</servlet-name>
+        <url-pattern>/P39</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P40</servlet-name>
+        <servlet-class>P40</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P40</servlet-name>
+        <url-pattern>/P40</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P41</servlet-name>
+        <servlet-class>P41</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P41</servlet-name>
+        <url-pattern>/P41</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P42</servlet-name>
+        <servlet-class>P42</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P42</servlet-name>
+        <url-pattern>/P42</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P43</servlet-name>
+        <servlet-class>P43</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P43</servlet-name>
+        <url-pattern>/P43</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P44</servlet-name>
+        <servlet-class>P44</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P44</servlet-name>
+        <url-pattern>/P44</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P45</servlet-name>
+        <servlet-class>P45</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P45</servlet-name>
+        <url-pattern>/P45</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P46</servlet-name>
+        <servlet-class>P46</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P46</servlet-name>
+        <url-pattern>/P46</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P47</servlet-name>
+        <servlet-class>P47</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P47</servlet-name>
+        <url-pattern>/P47</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P48</servlet-name>
+        <servlet-class>P48</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P48</servlet-name>
+        <url-pattern>/P48</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P49</servlet-name>
+        <servlet-class>P49</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P49</servlet-name>
+        <url-pattern>/P49</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>P50</servlet-name>
+        <servlet-class>P50</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>P50</servlet-name>
+        <url-pattern>/P50</url-pattern>
+    </servlet-mapping>
+
+</web-app>
